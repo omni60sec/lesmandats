@@ -1,0 +1,19 @@
+{
+  "title": "Les Mandats - Du mandat au bilan.",
+  "showCountries": false,
+  "description": "Explorer les engagements, bilans, preuves et sources des mandats publics.",
+  "repository": {
+    "url": "https://github.com/omni60sec/lesmandats",
+    "ref": "main"
+  },
+  "embedding": {
+    "model": "Xenova/multilingual-e5-small",
+    "revision": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+    "dtype": "q8",
+    "dimensions": 384,
+    "pooling": "mean",
+    "normalize": true,
+    "queryPrefix": "query: ",
+    "passagePrefix": "passage: "
+  }
+}

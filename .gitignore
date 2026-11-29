@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+dist/
+.cache/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.tmp
+**/data/exports/
+**/.cache/
+build/
+.openai/

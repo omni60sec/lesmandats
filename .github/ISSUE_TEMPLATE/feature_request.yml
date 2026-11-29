@@ -1,0 +1,25 @@
+name: Proposer une amélioration
+description: Expliquer un besoin concret et le résultat souhaité.
+title: "[Amélioration] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Que cherchez-vous à faire ?
+      description: Décrire une tâche concrète, pour qui elle est utile et ce qui la rend difficile aujourd’hui.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Résultat souhaité
+      description: Donner un exemple permettant de voir que l’amélioration répond au besoin. Préciser le mandat ou le parcours concerné si utile.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposition ou solution actuelle
+      description: Facultatif — décrire une piste, un exemple d’interface ou la manière dont vous contournez actuellement le problème.
+    validations:
+      required: false

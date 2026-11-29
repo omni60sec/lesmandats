@@ -1,0 +1,52 @@
+name: Signaler un problème
+description: Décrire un dysfonctionnement et les étapes pour le reproduire.
+title: "[Bug] "
+body:
+  - type: input
+    id: mandate
+    attributes:
+      label: Mandat concerné
+      description: Identifiant ou titre du mandat ; indiquer « tous » ou « aucun » si nécessaire.
+      placeholder: emmanuel-macron-2017-2022
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Adresse de la page
+      description: URL du site ou de l’éditeur local où le problème apparaît.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Navigateur et appareil
+      description: Nom et version du navigateur, système et type d’appareil. Pour un problème de script, préciser plutôt la commande et les versions de Python ou Node.
+      placeholder: Chrome 000, macOS, ordinateur
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes pour reproduire
+      description: Préciser les filtres, la mesure ouverte ou la question du chatbot si cela intervient dans le problème.
+      placeholder: |
+        1. Ouvrir…
+        2. Sélectionner…
+        3. Observer…
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Résultat observé
+      description: Décrire ce qui se passe ; joindre le message d’erreur ou une capture utile, sans information privée.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Résultat attendu
+      description: Décrire ce qui aurait dû se passer.
+    validations:
+      required: true

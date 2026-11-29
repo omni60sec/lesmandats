@@ -1,0 +1,41 @@
+name: Corriger une donnée
+description: Proposer une correction documentée pour un mandat précis.
+title: "[Données] "
+body:
+  - type: input
+    id: mandate
+    attributes:
+      label: Mandat concerné
+      description: Identifiant du mandat dans le catalogue ou lien vers sa page.
+      placeholder: emmanuel-macron-2017-2022
+    validations:
+      required: true
+  - type: input
+    id: record
+    attributes:
+      label: Table et identifiants concernés
+      description: Préciser les mesures, preuves, sources ou autres lignes concernées. Un même identifiant peut appartenir à plusieurs mandats.
+      placeholder: bilans — M-001 ; preuves — P-001
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Donnée actuelle et problème constaté
+      description: Citer le champ concerné et expliquer l’erreur ou l’information manquante.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Preuve ou source vérifiable
+      description: Fournir un lien ou le chemin du document, sa référence précise (page, passage ou date) et l’extrait pertinent. Conserver les limites de ce que la source permet d’affirmer.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Correction proposée
+      description: Donner la formulation ou la valeur souhaitée, avec les réserves nécessaires. Si une ligne doit être ajoutée ou supprimée, l’indiquer explicitement.
+    validations:
+      required: true

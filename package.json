@@ -1,0 +1,42 @@
+{
+  "name": "lesmandats",
+  "description": "Les Mandats - Du mandat au bilan.",
+  "homepage": "https://omni60sec.github.io/lesmandats/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/omni60sec/lesmandats.git"
+  },
+  "bugs": {
+    "url": "https://github.com/omni60sec/lesmandats/issues"
+  },
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "editor": "python scripts/editor_server.py",
+    "dev": "python scripts/editor_server.py --demo --no-open",
+    "prepare:data": "python scripts/prepare_data.py",
+    "test": "python -m unittest discover -s tests -v && node --check editor/editor.js && node --check web/app.js && node --test tests/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "build:semantic": "node scripts/build.mjs --semantic",
+    "check:generated": "python scripts/prepare_data.py --check",
+    "build:lexical": "node scripts/build.mjs --lexical",
+    "data": "python scripts/data_cli.py"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "3.8.1",
+    "@orama/orama": "3.1.18"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "fake-indexeddb": "6.2.8"
+  },
+  "overrides": {
+    "@huggingface/transformers": {
+      "sharp": "0.35.5"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

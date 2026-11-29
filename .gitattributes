@@ -1,0 +1,8 @@
+# Garder les CSV visibles dans les diffs de revue.
+mandats/**/data/csv/*.csv linguist-generated=false
+
+# Sorties déterministes : GitHub les replie, sans les exclure de Git.
+mandats/**/data/normalized/** linguist-generated=true
+mandats/**/content/** linguist-generated=true
+mandats/**/data/input-state.json linguist-generated=true
+mandats/**/data/aliases.json linguist-generated=true

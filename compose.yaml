@@ -1,0 +1,21 @@
+services:
+  editeur:
+    build: .
+    init: true
+    user: "${CLAIR_UID:-1000}:${CLAIR_GID:-1000}"
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - type: bind
+        source: ./mandats
+        target: /workspace/mandats
+        bind:
+          create_host_path: false
+    read_only: true
+    tmpfs:
+      - /tmp:mode=1777
+      - /workspace/.cache:mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

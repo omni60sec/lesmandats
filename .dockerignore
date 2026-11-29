@@ -1,0 +1,16 @@
+# Only the editor runtime enters the build context; no data or Git credentials.
+*
+!Dockerfile
+!requirements.txt
+!scripts/
+scripts/**
+!scripts/editor_server.py
+!scripts/dataset.py
+!scripts/prepare_data.py
+!scripts/mandates.py
+!editor/
+editor/**
+!editor/index.html
+!editor/editor.js
+!editor/editor.css
+!editor/favicon.svg

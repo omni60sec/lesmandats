@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "corpusVersion": "cd505a7f5e1d971a88cee55d199a0251b3ab06774d25529a40996fc331dc089a",
+  "sourceFiles": [
+    "data/csv/mesures.csv",
+    "data/csv/bilans.csv",
+    "data/csv/preuves.csv",
+    "data/csv/citations.csv",
+    "data/csv/sources.csv",
+    "data/csv/methode.csv",
+    "data/csv/thematiques.csv"
+  ],
+  "sourceSha256": "edf26bacf3c75f1a952826668b4e05fe93acf60d7c9d5703da45a2686cb4638c",
+  "example": false,
+  "counts": {
+    "mesures": 704,
+    "bilans": 704,
+    "preuves": 1698,
+    "citations": 1527,
+    "sources": 1121,
+    "methode": 21,
+    "thematiques": 1013
+  },
+  "chunks": 5342,
+  "documents": [],
+  "warnings": [
+    "Aucun document original fourni : le RAG porte sur les textes contenus dans les CSV."
+  ],
+  "mandateId": "emmanuel-macron-2017-2022",
+  "mandate": {
+    "id": "emmanuel-macron-2017-2022",
+    "country": "france",
+    "type": "presidentiel",
+    "title": "Emmanuel Macron — 2017–2022",
+    "person": "Emmanuel Macron",
+    "office": "Président de la République",
+    "territory": "France",
+    "startYear": 2017,
+    "endYear": 2022,
+    "assessmentDate": "2022-05-13",
+    "description": "Bilan des engagements du mandat présidentiel d’Emmanuel Macron de 2017 à 2022."
+  }
+}

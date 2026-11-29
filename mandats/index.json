@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "countries": [
+    {
+      "id": "france",
+      "label": "France",
+      "code": "FR"
+    }
+  ],
+  "defaultCountry": "france",
+  "defaultMandat": "emmanuel-macron-2017-2022",
+  "mandats": [
+    {
+      "id": "emmanuel-macron-2017-2022",
+      "title": "Emmanuel Macron — 2017–2022",
+      "person": "Emmanuel Macron",
+      "office": "Président de la République",
+      "territory": "France",
+      "startYear": 2017,
+      "endYear": 2022,
+      "assessmentDate": "2022-05-13",
+      "description": "Bilan des engagements du mandat présidentiel d’Emmanuel Macron de 2017 à 2022.",
+      "type": "presidentiel",
+      "country": "france"
+    }
+  ]
+}
